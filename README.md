@@ -1,2 +1,10 @@
-# Industry-Talk-Case-Study-ORTECH
-log activity for assignment 2
+ASSIGNMENT 2 – INDUSTRY TALK 2: ORTECH
+Group code: S03-G11
+Log activity
+
+| No | Date | Member | Task | Source / search / AI prompt used | Output / GitHub link |
+|----|------|--------|------|----------------------------------|----------------------|
+| 1  |      |        |      |                                  |                      |
+| 2  |      |        |      |                                  |                      |
+| 3  |      |        |      |                                  |                      |
+| 4  |      |        |      |                                  |                      |
